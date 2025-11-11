@@ -165,7 +165,7 @@ def show_birthday(args, book: AddressBook):
 
 
 @input_error
-def birthdays(args, book: AddressBook):
+def birthdays(book: AddressBook):
     result = book.get_upcoming_birthdays()
     if not result:
         return "No birthdays next week."
